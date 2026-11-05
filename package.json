@@ -1,0 +1,14 @@
+{
+  "name": "ch.artanim.walkinganimations",
+  "displayName": "Walking Animations",
+  "version": "0.1.0",
+  "unity": "6.3",
+  "description": "Examples of humanoid characters Walking in different styles",
+  "license": "CC-BY-NC-4.0",
+  "licensesUrl": "https://creativecommons.org/licenses/by-nc/4.0/",
+  "author": {
+    "name": "Artanim Foundation",
+    "url": "https://artanim.ch"
+  },
+  "dependencies": {}
+}
